@@ -14,6 +14,7 @@ def check(line: str) -> None:
     assert 1 <= len(line) <= 200, len(line)
     assert line.count(".") == 1 and line.endswith(".")
     assert "five more minutes" in line
+    assert "promoted" in line and "demotion" in line  # setup, then payoff
     assert "\n" not in line.strip()
 
 
